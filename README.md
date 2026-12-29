@@ -1,115 +1,95 @@
-<!-- ### Hi there 👋
-My name is <b>Trần Văn Đan Trường</b>, but you can address me <b>Harvey</b> as my nickname. -->
-<!--
-**TranTruongMMCII/TranTruongMMCII** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Trần Văn Đan Trường 👋
 
-Here are some ideas to get you started:
+You can call me Harvey. I'm a back-end software engineer at NAVER VIETNAM, working mainly with Java and Spring Boot. My work also covers full-stack development with ReactJS and applied AI/LLM research. I like working closely with front-end developers and making applications faster and more reliable.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Alongside work, I'm doing a Master's in Computer Science at the University of Information Technology (UIT), VNU-HCM. My research is on machine learning and computer vision on edge devices, specifically for person re-identification (ReID).
 
-### Hi there! 👋
+I've taught myself Golang, Kubernetes, ReactJS, and cloud services, with the goal of becoming a full-stack developer.
 
-- 👋 Greetings! I'm Trần Văn Đan Trường, also known as Harvey. I'm a dedicated software engineer specializing in backend development. Currently, I'm honing my skills at NAVER VIETNAM, contributing to the creation of robust and scalable applications.
-- 🎯 As a Java Backend Developer, my goal is to utilize my expertise and knowledge to develop efficient backend systems that elevate user experiences. 
-- 🤝 I'm committed to working closely with front-end developers, promptly addressing and resolving any issues, and continuously enhancing the performance and reliability of applications. My aim is to drive the success of the organization by delivering innovative solutions and exceptional results in every project.
-- 🌐 Throughout my career, I've worked with various languages including C/C++, Python, and Java. I have a wealth of experience with Spring Boot, a core area of my expertise. I've used Spring Boot to construct robust and scalable applications, incorporating features like data persistence and efficient processing.
-- 🚀 I've also taken the initiative to learn technologies like Golang, Kubernetes, ReactJS, and cloud services on my own. My goal is to evolve into a versatile full-stack developer capable of managing diverse aspects of application development.
-- 🤝 Beyond technical skills, I value teamwork and thrive in dynamic environments. I'm proactive, adaptable, and always eager to embrace new challenges and tasks. I believe in the power of continuous learning and make it a point to stay abreast of the latest industry trends and best practices.
-- 🙏 I appreciate your consideration of my profile. I'm eager to seize new opportunities that allow me to apply my skills and contribute to innovative projects. I look forward to connecting with professionals and organizations that share my passion for technology and development.
+🌐 **Portfolio:** [trantruongmmcii.vercel.app](https://trantruongmmcii.vercel.app/)
 
-#### 🛠 Skills
+## Experience
 
-|  | |
-| --- | --- |
-| 💻 **Programming Languages** | Java, C/C++, Python, C#, .NET, Golang, Rust |
-| 🛠️ **Technologies** | Spring, Spring Boot, Hibernate, Kafka, Restful API, Oracle Cloud, gRPC |
-| 🗄️ **Databases** | MSSQL, MySQL, MongoDB, Elasticsearch, Redis |
-| 🧰 **Tools** | Git, GitLab, Maven, Gradle, Jenkins, Kubernetes (in progress), Docker |
+**Software Engineer (Back-end), NAVER VIETNAM** (Sep 2023 - Present)
 
-#### 🏆 Honors & Awards
-| 📅 Year | 🏆 Award |
-| --- | --- |
-| 🏆 2023 | The first prize of HackYouth 2023: Real Impacts, Real Doers in FinTech Challenge |
-| 📝 2022 | Paper: Digital forensic analysis Dropbox application on Windows 10 devices |
-| 🥉 2021 | The third prize of Cisco Packet Tracer Competition |
-| 🎖️ 2020 | Consolation prize of Student Research powered by MOET |
-| 🎖️ 2019 | Consolation prize of ASEAN Information Security powered by VNISA |
-| 🏅 2019 | The special prize of Japanese Procon powered by Naprock |
-| 🥉 2019 | The third prize of Olympic Information Technology Vietnam |
-| 🥉 2019 | The third prize of the Procon competition |
+- Build and maintain back-end systems in Java and Spring, and improve their performance
+- Work with cross-functional teams on full-stack web development (with ReactJS), applied AI/LLM research, and project management support
 
-#### 📜 Certifications
-| 📜 Certification | 🏢 Issued By | 📅 Validity |
+**Back-end Developer, Hahalolo Travel Social Network** (May 2022 - Sep 2023)
+
+- Built features for Vietnam's first platform to combine an online travel agency (OTA) with a social network, including the newsfeed, tour search, and order management
+- Wrote and maintained microservice APIs for the web and mobile teams
+- Maintained the OTA platform and migrated it to its new version with minimal downtime
+- Used Kafka to keep large datasets up to date in real time, and Elasticsearch to make search fast
+
+**Back-end Developer, R2S Joint Stock Company** (Apr 2021 - May 2022)
+
+- Led development of a platform that helps small and medium-sized companies find interns and universities place their students
+- Designed the business logic and database, and wrote REST APIs for the front-end team with Java, Spring Boot, Spring Security, and MySQL
+
+**Android Developer (Internship), R2S Joint Stock Company** (Jan 2021 - Apr 2021)
+
+- Worked on an e-commerce app for medical supplies: designed and built the UI, and developed the REST APIs it used to read and write data on the server
+
+## Education
+
+| Degree | University | Dates |
 | --- | --- | --- |
-| 🌐 Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate | Oracle | Dec 2023 - Dec 2025|
-| 🌐 Oracle Cloud Data Management 2023 Certified Foundations Associate | Oracle | Aug 2023 - Aug 2025|
-| 🌐 Oracle Cloud Infrastructure 2023 Certified Architect Professional | Oracle | Aug 2023 - Aug 2025|
-| 🌐 Oracle Cloud Infrastructure 2023 Certified Architect Associate | Oracle | Jul 2023 - Jul 2025|
-| 🌐 Oracle Cloud Infrastructure 2023 Certified Foundations Associate | Oracle | Jul 2023 - Jul 2025 |
-| 🗣️ TOEIC Certificate | IIG | Sep 2022 - Sep 2024 |
-| 💻 Fullstack Web Development | R2S | Dec 2021 |
-| 📱 Android Developer | R2S | Jan 2021 |
-| 📊 Microsoft Office Specialist: Microsoft Office (Word, PowerPoint, Excel) | IIG | 2019, 2021, 2022 |
+| Master's, Computer Science | University of Information Technology (UIT), VNU-HCM | Dec 2025 - Jan 2028 (expected) |
+| Bachelor's, English Language Studies | The Mekong University (MKU) | Aug 2023 - Aug 2025 |
+| Bachelor's, Computer Science (GPA 3.76/4, valedictorian) | The Saigon International University (SIU) | Sep 2018 - Dec 2022 |
 
-#### 💼 Experience
+## Publication
 
-- **Software Engineer (Back-end)**, NAVER VIETNAM, Sep 2023 - now
-  - 💻 Developed and maintained backend systems using Java and Spring.
-  - 🤝 Collaborated with cross-functional teams to deliver high-quality software solutions.
-  - ⚡ Implemented performance optimizations to improve system efficiency.
+- [Digital forensic analysis of Dropbox on Windows 10 devices](https://doi.org/10.54607/hcmue.js.20.7.3616%282023%29) (in Vietnamese). Văn Thiên Hoàng, Trần Văn Đan Trường, Đặng Văn Thành Nhân. Ho Chi Minh City University of Education Journal of Science, 20(7), 1180-1189, 2023.
 
-- **Back-End Developer**, Hahalolo Travel Social Network Joint Stock Company, May 2022 - Sep 2023
-    - 🚀 Built and developed Vietnam's first OTA combined social network platform, ensuring its scalability, reliability, and security.
-    - 🛠️ Efficiently utilized technologies and implemented best practices to drive profitability and operational excellence.
-    - 🔄 Successfully maintained and migrated the previous version of the OTA platform to the new version, minimizing downtime and ensuring a seamless transition.
-    - 🌐 Developed and maintained APIs for front-end teams using microservice architecture, enabling efficient communication between frontend and back-end systems.
-    - 📊 Expertly handled and managed large datasets, ensuring real-time updates and optimal performance for data retrieval.
-    - ⏱️ Prioritized speed and responsiveness in information delivery to end users, enhancing the overall user experience.
+## Skills
 
-- **Back-End Developer**, R2S Joint Stock Company, Apr 2021 - May 2022
-    - 🏗️ Spearheaded the building and development of the Internship platform, ensuring its scalability, reliability, and performance.
-    - 🛠️ Implemented efficient and profitable use of technologies, optimizing resource utilization and delivering cost-effective solutions.
-    - 🗄️ Designed robust business and database architecture, enabling seamless data management and retrieval.
-    - 🌐 Developed REST APIs for front-end teams, facilitating seamless integration between front-end and back-end systems.
-    - 🤝 Collaborated with cross-functional teams to ensure efficient development and timely delivery of project milestones.
+| Area | Technologies |
+| --- | --- |
+| **Languages** | Java, C/C++, Python, C#, Golang, Rust |
+| **Back end** | Spring, Spring Boot, Hibernate, .NET, RESTful APIs, gRPC, Kafka |
+| **Front end** | ReactJS |
+| **AI and research** | PyTorch, machine learning, computer vision, LLMs, generative AI |
+| **Databases** | MySQL, MSSQL, MongoDB, Elasticsearch, Redis |
+| **Cloud and DevOps** | Oracle Cloud, AWS, Docker, Kubernetes (fundamentals), Jenkins, GitHub Actions, Nginx, Linux |
+| **Tools** | Git, GitLab, Maven, Gradle, JUnit, Mockito, Postman |
 
-- **Android Developer**, R2S Joint Stock Company, Jan 2021 - Apr 2021
-    - 🤝 Collaborated as an intern on the E-Commerce project, actively contributing to UI design and implementation.
-    - 🎨 Designed and handled UI events to ensure a seamless and user-friendly experience.
-    - 🌐 Developed robust REST APIs to interact with the server, enabling efficient data retrieval and manipulation.
-    - 📝 Implemented CRUD operations for data management, ensuring accuracy and consistency.
+## Honors and awards
 
-- **Software Engineer (Internship)**, JPMorgan Chase & Co., Oct 2021 - Nov 2021
-    - 📈 Interface with a stock price data feed and set the system for analysis of data.
-    - 📊 Implement the perspective open source code in preparation for data visualization.
-    - 📉 Use Perspective to create the chart for the trader's dashboard.
-    - 🎁 Make a contribution to Perspective or other projects backlogs.
+| Year | Award |
+| --- | --- |
+| 2023 | First prize, HackYouth 2023: Real Impacts, Real Doers in FinTech Challenge |
+| 2021 | Third prize, Cisco Packet Tracer Competition |
+| 2020 | Consolation prize, Student Research (Ministry of Education and Training) |
+| 2019 | Consolation prize, ASEAN Information Security (VNISA) |
+| 2019 | Special prize, Japanese Procon (NAPROCK) |
+| 2019 | Third prize, Vietnam Olympiad in Informatics |
+| 2019 | Third prize, Procon |
 
-#### 🎓 Education
-| 🎓 Degree | 🏫 University | 📅 Year |
+## Certifications
+
+| Certification | Issued by | Validity |
 | --- | --- | --- |
-| Bachelor's Degree in English Major | The Mekong University | Expected graduation: June 2025 |
-| Bachelor's Degree in Computer Science | The Saigon International University | Sep 2018 - Dec 2022 |
+| Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate | Oracle | Dec 2023 - Dec 2025 |
+| Oracle Cloud Data Management 2023 Certified Foundations Associate | Oracle | Aug 2023 - Aug 2025 |
+| Oracle Cloud Infrastructure 2023 Certified Architect Professional | Oracle | Aug 2023 - Aug 2025 |
+| Oracle Cloud Infrastructure 2023 Certified Architect Associate | Oracle | Jul 2023 - Jul 2025 |
+| Oracle Cloud Infrastructure 2023 Certified Foundations Associate | Oracle | Jul 2023 - Jul 2025 |
+| TOEIC Certificate | IIG | Sep 2022 - Sep 2024 |
+| Fullstack Web Development | R2S | Dec 2021 |
+| Android Developer | R2S | Jan 2021 |
+| Microsoft Office Specialist (Word, PowerPoint, Excel) | IIG | 2019, 2021, 2022 |
 
-#### 📄 [Curriculum Vitae](./TranVanDanTruong-CV-BackEndDeveloper.pdf)
+I also took JPMorgan Chase & Co.'s software engineering internship as a remote online course (Oct 2021 - Nov 2021). I connected a stock price feed and charted it on a trader's dashboard with Perspective, an open-source library.
 
-#### 📞 Contact
-- 📧 Email: [truong.tranvandan@gmail.com](mailto:truong.tranvandan@gmail.com)
-- 💼 LinkedIn: [TranTruongMMCII](https://www.linkedin.com/in/trantruongmmcii)
-- 👥 Facebook: [TranTruongMMCII](https://www.facebook.com/TranTruongMMCII/)
-- 📸 Instagram: [TranTruongMMCII](https://www.instagram.com/TranTruongMMCII/)
-- 🐦 Twitter: [TranTruongMMCII](https://twitter.com/TranTruongMMCII)
-- 📚 Github: [TranTruongMMCII](https://github.com/TranTruongMMCII)
-- 💬 Skype: [live:truongtlt147](https://join.skype.com/invite/xyKvbkUr4dT0)
+## Contact
 
+- Email: [truong.tranvandan@gmail.com](mailto:truong.tranvandan@gmail.com)
+- LinkedIn: [trantruongmmcii](https://www.linkedin.com/in/trantruongmmcii)
+- Facebook: [TranTruongMMCII](https://www.facebook.com/TranTruongMMCII/)
+- Instagram: [TranTruongMMCII](https://www.instagram.com/TranTruongMMCII/)
+- X (Twitter): [TranTruongMMCII](https://x.com/TranTruongMMCII)
+- CV: [PDF, 2023](./TranVanDanTruong-CV-BackEndDeveloper.pdf)
 
-📫 Feel free to reach out to me if you have any questions or if you'd like to collaborate on a project!
-
+Feel free to reach out if you have a question or want to collaborate on a project.
